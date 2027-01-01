@@ -1,5 +1,5 @@
-A-strafe left
-D-Strafe right
+A-move left
+D-move right
 Dont Crash!
 
 
